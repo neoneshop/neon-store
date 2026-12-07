@@ -1,0 +1,153 @@
+
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090910">
+  <meta name="description" content="تصفح بطاقات NEON الرقمية">
+  <title>البطاقات | NEON</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+
+<body>
+
+<header class="site-header">
+
+  <a class="brand" href="index.html">
+    <span class="brand-mark">N</span>
+    <span>NEON</span>
+  </a>
+
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a class="active" href="category.html?cat=all">البطاقات</a>
+    <a href="account.html">حسابي</a>
+    <a href="cart.html">السلة <b class="cart-count">0</b></a>
+  </nav>
+
+  <a class="header-cta" href="cart.html">
+    السلة <span>↗</span>
+  </a>
+
+</header>
+
+
+<main class="wrap page-main">
+
+  <div class="breadcrumbs">
+    <a href="index.html">الرئيسية</a>
+    <span>/</span>
+    <span>البطاقات</span>
+  </div>
+
+
+  <div class="page-title">
+
+    <div>
+      <span class="eyebrow">NEON DIGITAL STORE</span>
+      <h1 id="categoryTitle">كل البطاقات</h1>
+      <p>اختر المنصة والمنطقة المناسبة لحسابك.</p>
+    </div>
+
+    <div class="currency-pill">
+      العملة المحلية:
+      <b>﷼ SAR</b>
+    </div>
+
+  </div>
+
+
+  <!-- REGION SELECTOR -->
+
+  <section class="section" style="padding-top:0;padding-bottom:25px">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">REGION SELECTOR</span>
+        <h2 style="font-size:21px">المتجر حسب المنطقة</h2>
+      </div>
+    </div>
+
+    <div class="category-grid">
+
+      <a class="category-card" href="category.html?cat=all&region=SA">
+        <span class="category-icon">SA</span>
+        <strong>السعودية 🇸🇦</strong>
+        <small>بطاقات المنطقة السعودية</small>
+      </a>
+
+      <a class="category-card" href="category.html?cat=all&region=US">
+        <span class="category-icon">US</span>
+        <strong>أمريكا 🇺🇸</strong>
+        <small>بطاقات المنطقة الأمريكية</small>
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- FILTERS -->
+
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">FIND YOUR CARD</span>
+      <h2 style="font-size:21px">تصفح المنتجات</h2>
+    </div>
+  </div>
+
+  <div class="filter-row" id="filterRow"></div>
+
+
+  <!-- PRODUCTS -->
+
+  <div class="product-grid" id="allProducts"></div>
+
+
+  <!-- NOTICE -->
+
+  <div class="notice">
+
+    <b>معلومة مهمة قبل اختيار البطاقة</b>
+
+    <p>
+      تأكد من أن منطقة البطاقة تطابق منطقة حسابك.
+      البطاقات الأمريكية ليست بديلًا عن البطاقات السعودية،
+      والعكس صحيح.
+    </p>
+
+    <p>
+      أسعار البيع والمخزون غير معتمدين في النسخة التجريبية.
+    </p>
+
+  </div>
+
+</main>
+
+
+<footer class="footer">
+
+  <div class="wrap footer-inner">
+
+    <a class="brand" href="index.html">
+      <span class="brand-mark">N</span>
+      <span>NEON</span>
+    </a>
+
+    <p>عالمك الرقمي في مكان واحد.</p>
+
+    <span>© 2026 NEON</span>
+
+  </div>
+
+</footer>
+
+</body>
+</html>
